@@ -1,6 +1,5 @@
 ### hey there! 
 
-I'm todouro; a non-technical person who enjoys turning ideas into projects. 
-My projects mostly start with late night motivation and cool ideas I think will work.
+I make stuff when i want to; most of the times not finishing what i started.
 
 ---
